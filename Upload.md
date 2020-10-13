@@ -21,4 +21,6 @@ These rules aim to reduce the required bandwith of the server. As, again, the se
 You can update your own liveries by uploading them again.
 
 If you try to modify the livery of another user an error is shown:
+
+
 ![Updating a foreign livery](https://github.com/Mayerch1/AccLiverySyncer/blob/master/wiki/Upload_3.png)
