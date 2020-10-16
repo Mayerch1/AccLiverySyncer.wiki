@@ -1,8 +1,8 @@
 This wiki will guide you through the usage of AccLiverySyncer
 
-* [Setup](../Setup)
-* [Download](../Download)
-* [Upload](../Upload)
+* [Setup](Setup)
+* [Download](Download)
+* [Upload](Upload)
 
 
 ### Update Application
